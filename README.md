@@ -35,6 +35,24 @@ Sorting a sorted chest writes nothing, and the same chest always sorts the same 
 - The contents live in each player's own data, saved together with their inventory, so a crash can't split the two. A readable copy is written for admins after every save ([format](docs/trunk-copies.md)).
 - If a player's stored data can't be read, that trunk stays shut and the data is left untouched, rather than showing an empty trunk.
 
+## Works with
+
+**Requires**
+
+Requires nothing else.
+
+**Works with**
+
+None of these are needed for Portmanteau to work.
+
+- **Multiverse-Inventories**: reads the trunk's inventory groups.
+- **Prism**: records quick transfers.
+- **GriefPrevention**: checks container trust in claims.
+
+**Required by**
+
+Nothing requires it.
+
 ## Install
 
 1. Paper 26.1 or newer, Java 25.

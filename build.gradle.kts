@@ -54,4 +54,5 @@ tasks.test {
 tasks.jar {
     archiveBaseName.set("Portmanteau")
     from("LICENSE")
+    from("NOTICE")
 }

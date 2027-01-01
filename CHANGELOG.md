@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Shorter player messages, toggle labels and trunk title; all now fit on one chat line. Servers that already have `lang/en_us.yml` keep their saved wording until it's deleted or edited. Unit tests pass; the live bot suite's expected wording was updated but not run, and nothing was seen in a real game client.
+
 ## 0.1.2
 
 - **Quick transfers are recorded in Prism** (4.4 and up) when it's installed, as item-insert and item-remove by the player at the container. Each kind of item gets one record with the count moved, and only once the transfer has stuck. A sort moves nothing in or out, so it isn't recorded. Portmanteau finds Prism by itself, doesn't need it, and says once if it can't reach Prism's API. Prism replaced CoreProtect on the owner's servers (D168).

@@ -333,7 +333,7 @@ export async function trunkSuite(version, { sorting = true } = {}) {
       const logged = s.grep(/can't be read: .*stays shut/, m).length > 0
       await quit(b2)
       r.check('damaged data keeps the trunk shut and untouched', !opened && after.sha === bytes.sha && logged
-        && b2.chat_.some(c => /can't be opened right now/.test(c)), 'player told kindly, admins told, stored bytes unchanged')
+        && b2.chat_.some(c => /Trunk locked to keep items safe/.test(c)), 'player told kindly, admins told, stored bytes unchanged')
     })
     await r.run('admin copy', async () => {
       const dir = path.join(s.dir, 'plugins', 'Portmanteau', 'trunk-copies', alexUuid)
